@@ -3,7 +3,7 @@
 - Prosthetics
   - [Shoulder-arm](https://github.com/MasterKkokoros/RimworldMods/wiki/Shoulder%E2%80%90arm-PAO)
   - [Leg](https://github.com/MasterKkokoros/RimworldMods/wiki/Leg-PAO)
-  - [[Jaw]]
+  - [Jaw](https://github.com/MasterKkokoros/RimworldMods/wiki/Jaw-PAO)
   - [[Eye]]
   - [[Ear]]
   - [[Nose]]
