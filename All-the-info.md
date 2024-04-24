@@ -1,3 +1,2 @@
-ex1
-ex2
-ex3
+- [[Wiki](https://github.com/MasterKkokoros/RimworldMods/wiki)]
+  - [[Prosthetics-and-Organs-by-Kkokoros!](https://github.com/MasterKkokoros/RimworldMods/wiki/Prosthetics-and-Organs-by-Kkokoros!)]
