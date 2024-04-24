@@ -2,7 +2,7 @@
 # More Info:
 - Prosthetics
   - [Shoulder-arm](https://github.com/MasterKkokoros/RimworldMods/wiki/Shoulder%E2%80%90arm-PAO)
-  - [[Leg]]
+  - [Leg](https://github.com/MasterKkokoros/RimworldMods/wiki/Leg-PAO)
   - [[Jaw]]
   - [[Eye]]
   - [[Ear]]
