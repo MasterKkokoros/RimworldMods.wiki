@@ -1,0 +1,23 @@
+
+# More Info:
+- Prosthetics
+  - [[Shoulder-arm]]
+  - [[Leg]]
+  - [[Jaw]]
+  - [[Eye]]
+  - [[Ear]]
+  - [[Nose]]
+  - [[Neck]]
+  - [[Spine]]
+  - [[Pelvis]]
+  - [[Sternum]]
+  - [[Ribcage]]
+  - [[Exoskeleton]]
+  - [[Misc]]
+- Organs
+  - [[Heart]]
+  - [[Kidney]]
+  - [[Liver]]
+  - [[Stomach]]
+  - [[Lung]]
+  - [[Brain]]
