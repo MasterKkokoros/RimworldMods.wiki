@@ -7,7 +7,7 @@ width="150"
 height="150"> <br>
 
 ### Stats
-Part Efficiency: 40%<br>
+Part Efficiency: 60%<br>
 
 DamageType: blunt <br>
 Power: 7 <br>
