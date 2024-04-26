@@ -1,12 +1,13 @@
-# Leg
-There are 5 tiers of Leg! <br>
-They are replacements for the legs and they replace the pawn's leg. <br>
-## Tier 0
+Leg <br>
+There are 5 tiers of legs! <br>
+They are replacements for the pawn's leg. <br>
+### Tier 0
 <img src="https://github.com/MasterKkokoros/RimworldMods/blob/main/Prosthetics%20and%20Organs%20by%20Kkokoros!/Textures/Things/Item/BodyPart/KokuBasicProsthesis.png" 
 alt="Tier 0 image" 
 width="150" 
 height="150"> <br>
 
+## wodden leg
 ### Stats
 Part Efficiency: 60%<br>
 
@@ -16,6 +17,7 @@ alt="Tier 1 image"
 width="150" 
 height="150"> <br>
 
+## simple hydraulic leg
 ### Stats
 Part Efficiency: 75%<br>
 
@@ -25,6 +27,7 @@ alt="Tier 2 image"
 width="150" 
 height="150"> <br>
 
+## Bionic leg
 ### Stats
 Part Efficiency: 125%<br>
 
@@ -34,6 +37,7 @@ alt="Tier 3 image"
 width="150" 
 height="150"> <br>
 
+## advanced bionic leg
 ### Stats
 Part Efficiency: 145%<br>
 
@@ -43,6 +47,7 @@ alt="Tier 4 image"
 width="150" 
 height="150"> <br>
 
+## ultra bionic leg
 ### Stats
 Part Efficiency: 155%<br>
 
