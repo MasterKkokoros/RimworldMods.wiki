@@ -1,6 +1,6 @@
 Neck <br>
 There are 3 tiers of Neck! <br>
-They are replacements for the pawn's neck. <br>
+They are implants for the pawn's neck. <br>
 
 # Tier 2
 <img src="https://github.com/MasterKkokoros/RimworldMods/blob/main/Prosthetics%20and%20Organs%20by%20Kkokoros!/Textures/Things/Item/BodyPart/KokuBionics.png" 
