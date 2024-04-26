@@ -7,7 +7,7 @@
   - [Eye](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Eye)
   - [Ear](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Ear)
   - [Nose](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Nose)
-  - [[Neck]]
+  - [Neck](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Neck)
   - [[Spine]]
   - [[Pelvis]]
   - [[Sternum]]
