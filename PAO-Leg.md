@@ -8,7 +8,6 @@ width="150"
 height="150"> <br>
 
 ## wodden leg
-### Stats
 Part Efficiency: 60%<br>
 
 # Tier 1
@@ -18,7 +17,6 @@ width="150"
 height="150"> <br>
 
 ## simple hydraulic leg
-### Stats
 Part Efficiency: 75%<br>
 
 # Tier 2
@@ -28,7 +26,6 @@ width="150"
 height="150"> <br>
 
 ## Bionic leg
-### Stats
 Part Efficiency: 125%<br>
 
 # Tier 3
@@ -38,7 +35,6 @@ width="150"
 height="150"> <br>
 
 ## advanced bionic leg
-### Stats
 Part Efficiency: 145%<br>
 
 # Tier 4
@@ -48,6 +44,5 @@ width="150"
 height="150"> <br>
 
 ## ultra bionic leg
-### Stats
 Part Efficiency: 155%<br>
 
