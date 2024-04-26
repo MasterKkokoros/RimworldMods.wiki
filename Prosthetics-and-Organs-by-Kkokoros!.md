@@ -17,7 +17,7 @@
 - Organs
   - [Heart](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Heart)
   - [Kidney](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Kidney)
-  - [[Liver]]
+  - [Liver](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Liver)
   - [[Stomach]]
   - [[Lung]]
   - [[Brain]]
