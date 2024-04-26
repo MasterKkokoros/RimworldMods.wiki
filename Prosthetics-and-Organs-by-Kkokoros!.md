@@ -15,7 +15,7 @@
   - [Exoskeleton](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Exoskeleton)
   - [[Misc]]
 - Organs
-  - [[Heart]]
+  - [Heart](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Heart)
   - [[Kidney]]
   - [[Liver]]
   - [[Stomach]]
