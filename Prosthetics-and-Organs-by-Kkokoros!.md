@@ -23,12 +23,15 @@
   - [Lung](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Lung)
   - [Brain](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Brain)
 - Supported Xenos
-  -
-  -
-  -
-  -
-  -
-  -
-  -
-  -
-  -
+  - [Apini Playable Race, Continued!](https://steamcommunity.com/sharedfiles/filedetails/?id=2204437968)
+  - [Bun Race (tail)](https://steamcommunity.com/sharedfiles/filedetails/?id=2108324996)
+  - [Horan, The tiny tiger race (tail)](https://steamcommunity.com/sharedfiles/filedetails/?id=2767517057)
+  - [Kiiro Race (tail)](https://steamcommunity.com/sharedfiles/filedetails/?id=2988200143)
+  - [Maru Race (tail)](https://steamcommunity.com/sharedfiles/filedetails/?id=2817638066)
+  - [Nyaron race (tail)](https://steamcommunity.com/sharedfiles/filedetails/?id=1854376306)
+  - [Rabbie The Moonrabbit race (tail)](https://steamcommunity.com/sharedfiles/filedetails/?id=1837246563)
+  - [Kurin HAR Edition (tail,ear)](https://steamcommunity.com/sharedfiles/filedetails/?id=2326430787)
+  - [Naki Race HAR Edition (tail,ear)](https://steamcommunity.com/sharedfiles/filedetails/?id=2889039997)
+  - [Silkiera Race (tail,ear)](https://steamcommunity.com/sharedfiles/filedetails/?id=2233666290)
+  - [NewRatkinPlus (tail,ear)](https://steamcommunity.com/sharedfiles/filedetails/?id=1578693166)
+  - [Moyo-From the depth (tail)](https://steamcommunity.com/sharedfiles/filedetails/?id=2182305386)
