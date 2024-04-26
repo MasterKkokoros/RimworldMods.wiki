@@ -14,7 +14,7 @@
   - [Ribcage](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Ribcage)
   - [Exoskeleton](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Exoskeleton)
   - Misc
-    - [Dubs Hygiene]()
+    - [Dubs Hygiene](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Dubs-Hygiene)
 - Organs
   - [Heart](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Heart)
   - [Kidney](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Kidney)
