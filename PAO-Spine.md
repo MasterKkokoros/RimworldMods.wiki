@@ -9,7 +9,6 @@ width="150"
 height="150"> <br>
 
 ## bionic spine
-### Stats
 - Part Efficiency: 125%<br>
 - Manipulation +15% <br>
 
@@ -20,7 +19,6 @@ width="150"
 height="150"> <br>
 
 ## advanced bionic spine
-### Stats
 - Part Efficiency: 145%<br>
 - Manipulation +25% <br>
 
@@ -31,6 +29,5 @@ width="150"
 height="150"> <br>
 
 ## ultra bionic spine
-### Stats
 - Part Efficiency: 155%<br>
 - Manipulation +50% <br>
