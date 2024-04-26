@@ -11,7 +11,7 @@
   - [Spine](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Spine)
   - [Pelvis](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Pelvis)
   - [Sternum](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Sternum)
-  - [[Ribcage]]
+  - [Ribcage](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Ribcage)
   - [[Exoskeleton]]
   - [[Misc]]
 - Organs
