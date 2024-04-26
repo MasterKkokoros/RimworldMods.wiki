@@ -13,7 +13,8 @@
   - [Sternum](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Sternum)
   - [Ribcage](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Ribcage)
   - [Exoskeleton](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Exoskeleton)
-  - [[Misc]]
+  - Misc
+    - [Dubs Hygiene]()
 - Organs
   - [Heart](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Heart)
   - [Kidney](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Kidney)
