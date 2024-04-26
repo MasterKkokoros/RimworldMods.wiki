@@ -9,8 +9,8 @@ width="150"
 height="150"> <br>
 
 ## bionic neck
-### Stats
-Part Efficiency: 125%<br>
+- Part Efficiency: 125%<br>
+- Consciousness -30% <br>
 
 # Tier 3
 <img src="https://github.com/MasterKkokoros/RimworldMods/blob/main/Prosthetics%20and%20Organs%20by%20Kkokoros!/Textures/Things/Item/BodyPart/KokuAdvancedBionics.png" 
@@ -19,8 +19,8 @@ width="150"
 height="150"> <br>
 
 ## advanced bionic neck
-### Stats
-Part Efficiency: 145%<br>
+- Part Efficiency: 145%<br>
+- Consciousness -15% <br>
 
 # Tier 4
 <img src="https://github.com/MasterKkokoros/RimworldMods/blob/main/Prosthetics%20and%20Organs%20by%20Kkokoros!/Textures/Things/Item/BodyPart/KokuUltraBionics.png" 
@@ -29,5 +29,4 @@ width="150"
 height="150"> <br>
 
 ## ultra bionic neck
-### Stats
-Part Efficiency: 155%<br>
+- Part Efficiency: 155%<br>
