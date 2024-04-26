@@ -9,7 +9,6 @@ width="150"
 height="150"> <br>
 
 ## artificial eye
-### Stats
 - Part Efficiency: 75%<br>
 
 # Tier 2
@@ -19,7 +18,6 @@ width="150"
 height="150"> <br>
 
 ## bionic eye
-### Stats
 - Part Efficiency: 125%<br>
 
 # Tier 3
@@ -29,7 +27,6 @@ width="150"
 height="150"> <br>
 
 ## advanced bionic eye
-### Stats
 - Part Efficiency: 145%<br>
 
 # Tier 4
@@ -39,5 +36,4 @@ width="150"
 height="150"> <br>
 
 ## ultra bionic eye
-### Stats
 - Part Efficiency: 155%<br>
