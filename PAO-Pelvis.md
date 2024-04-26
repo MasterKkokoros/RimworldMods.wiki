@@ -1,47 +1,33 @@
-# Pelvis
-There are 5 tiers of Pelvis! <br>
-They are replacements for the pelvis and they replace the pawn's pelvis. <br>
-## Tier 0
-<img src="https://github.com/MasterKkokoros/RimworldMods/blob/main/Prosthetics%20and%20Organs%20by%20Kkokoros!/Textures/Things/Item/BodyPart/KokuBasicProsthesis.png" 
-alt="Tier 0 image" 
-width="150" 
-height="150"> <br>
+Pelvis <br>
+There are 3 tiers of Pelvis! <br>
+They are replacements for the pawn's pelvis. <br>
 
-### Stats
-Part Efficiency: 60%<br>
-
-## Tier 1
-<img src="https://github.com/MasterKkokoros/RimworldMods/blob/main/Prosthetics%20and%20Organs%20by%20Kkokoros!/Textures/Things/Item/BodyPart/KokuSimpleProsthesis.png" 
-alt="Tier 1 image" 
-width="150" 
-height="150"> <br>
-
-### Stats
-Part Efficiency: 75%<br>
-
-## Tier 2
+# Tier 2
 <img src="https://github.com/MasterKkokoros/RimworldMods/blob/main/Prosthetics%20and%20Organs%20by%20Kkokoros!/Textures/Things/Item/BodyPart/KokuBionics.png" 
 alt="Tier 2 image" 
 width="150" 
 height="150"> <br>
 
+## bionic pelvis
 ### Stats
-Part Efficiency: 125%<br>
+- Part Efficiency: 125%<br>
 
-## Tier 3
+# Tier 3
 <img src="https://github.com/MasterKkokoros/RimworldMods/blob/main/Prosthetics%20and%20Organs%20by%20Kkokoros!/Textures/Things/Item/BodyPart/KokuAdvancedBionics.png" 
 alt="Tier 3 image" 
 width="150" 
 height="150"> <br>
 
+## advanced bionic pelvis
 ### Stats
-Part Efficiency: 145%<br>
+- Part Efficiency: 145%<br>
 
-## Tier 4
+# Tier 4
 <img src="https://github.com/MasterKkokoros/RimworldMods/blob/main/Prosthetics%20and%20Organs%20by%20Kkokoros!/Textures/Things/Item/BodyPart/KokuUltraBionics.png" 
 alt="Tier 4 image" 
 width="150" 
 height="150"> <br>
 
+## ultra bionic pelvis
 ### Stats
-Part Efficiency: 155%<br>
+- Part Efficiency: 155%<br>
