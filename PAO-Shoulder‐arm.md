@@ -8,7 +8,6 @@ width="150"
 height="150"> <br>
 
 ## wooden shoulder-arm
-### Stats
 - Part Efficiency: 60%<br>
 - DamageType: blunt <br>
 - Power: 7 <br>
@@ -21,7 +20,6 @@ width="150"
 height="150"> <br>
 
 ## simple hydraulic shoulder-arm
-### Stats
 - Part Efficiency: 75%<br>
 - DamageType: blunt <br>
 - Power: 8.2 <br>
@@ -34,7 +32,6 @@ width="150"
 height="150"> <br>
 
 ## bionic shoulder-arm
-### Stats
 - Part Efficiency: 125%<br>
 - DamageType: blunt <br>
 - Power: 10 <br>
@@ -47,7 +44,6 @@ width="150"
 height="150"> <br>
 
 ## advanced bionic shoulder-arm
-### Stats
 - Part Efficiency: 145%<br>
 - DamageType: blunt <br>
 - Power: 13 <br>
@@ -60,7 +56,6 @@ width="150"
 height="150"> <br>
 
 ## ultra bionic shoulder-arm
-### Stats
 - Part Efficiency: 155%<br>
 - DamageType: blunt <br>
 - Power: 15 <br>
