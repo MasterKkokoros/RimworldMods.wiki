@@ -9,7 +9,7 @@
   - [Nose](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Nose)
   - [Neck](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Neck)
   - [Spine](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Spine)
-  - [[Pelvis]]
+  - [Pelvis](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Pelvis)
   - [[Sternum]]
   - [[Ribcage]]
   - [[Exoskeleton]]
