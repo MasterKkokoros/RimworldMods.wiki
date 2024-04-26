@@ -1,6 +1,6 @@
-Shoulder-arm
-There are 5 tiers of Shoulder-arm! <br>
-They are replacements for the arms and they replace the pawn's shoulder. <br>
+Shoulder-arm <br>
+There are 5 tiers of shoulder-arm! <br>
+They are replacements for the pawn's shoulder. <br>
 # Tier 0
 <img src="https://github.com/MasterKkokoros/RimworldMods/blob/main/Prosthetics%20and%20Organs%20by%20Kkokoros!/Textures/Things/Item/BodyPart/KokuBasicProsthesis.png" 
 alt="Tier 0 image" 
