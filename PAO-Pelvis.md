@@ -9,7 +9,6 @@ width="150"
 height="150"> <br>
 
 ## bionic pelvis
-### Stats
 - Part Efficiency: 125%<br>
 
 # Tier 3
@@ -19,7 +18,6 @@ width="150"
 height="150"> <br>
 
 ## advanced bionic pelvis
-### Stats
 - Part Efficiency: 145%<br>
 
 # Tier 4
@@ -29,5 +27,4 @@ width="150"
 height="150"> <br>
 
 ## ultra bionic pelvis
-### Stats
 - Part Efficiency: 155%<br>
