@@ -8,7 +8,7 @@ width="150"
 height="150"> <br>
 
 ## wodden leg
-Part Efficiency: 60%<br>
+- Part Efficiency: 60%<br>
 
 # Tier 1
 <img src="https://github.com/MasterKkokoros/RimworldMods/blob/main/Prosthetics%20and%20Organs%20by%20Kkokoros!/Textures/Things/Item/BodyPart/KokuSimpleProsthesis.png" 
@@ -17,7 +17,7 @@ width="150"
 height="150"> <br>
 
 ## simple hydraulic leg
-Part Efficiency: 75%<br>
+- Part Efficiency: 75%<br>
 
 # Tier 2
 <img src="https://github.com/MasterKkokoros/RimworldMods/blob/main/Prosthetics%20and%20Organs%20by%20Kkokoros!/Textures/Things/Item/BodyPart/KokuBionics.png" 
@@ -26,7 +26,7 @@ width="150"
 height="150"> <br>
 
 ## Bionic leg
-Part Efficiency: 125%<br>
+- Part Efficiency: 125%<br>
 
 # Tier 3
 <img src="https://github.com/MasterKkokoros/RimworldMods/blob/main/Prosthetics%20and%20Organs%20by%20Kkokoros!/Textures/Things/Item/BodyPart/KokuAdvancedBionics.png" 
@@ -35,7 +35,7 @@ width="150"
 height="150"> <br>
 
 ## advanced bionic leg
-Part Efficiency: 145%<br>
+- Part Efficiency: 145%<br>
 
 # Tier 4
 <img src="https://github.com/MasterKkokoros/RimworldMods/blob/main/Prosthetics%20and%20Organs%20by%20Kkokoros!/Textures/Things/Item/BodyPart/KokuUltraBionics.png" 
@@ -44,5 +44,5 @@ width="150"
 height="150"> <br>
 
 ## ultra bionic leg
-Part Efficiency: 155%<br>
+- Part Efficiency: 155%<br>
 
