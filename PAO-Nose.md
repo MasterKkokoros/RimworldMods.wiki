@@ -1,14 +1,6 @@
 # Nose
-There are 5 tiers of Nose! <br>
+There are 4 tiers of Nose! <br>
 They are replacements for the nose and they replace the pawn's nose. <br>
-## Tier 0
-<img src="https://github.com/MasterKkokoros/RimworldMods/blob/main/Prosthetics%20and%20Organs%20by%20Kkokoros!/Textures/Things/Item/BodyPart/KokuBasicProsthesis.png" 
-alt="Tier 0 image" 
-width="150" 
-height="150"> <br>
-
-### Stats
-Part Efficiency: 60%<br>
 
 ## Tier 1
 <img src="https://github.com/MasterKkokoros/RimworldMods/blob/main/Prosthetics%20and%20Organs%20by%20Kkokoros!/Textures/Things/Item/BodyPart/KokuSimpleProsthesis.png" 
