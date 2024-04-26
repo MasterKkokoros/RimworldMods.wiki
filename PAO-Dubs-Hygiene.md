@@ -1,0 +1,1 @@
+Compatibility with the mod [Dubs Bad Hygiene](https://steamcommunity.com/sharedfiles/filedetails/?id=836308268)
