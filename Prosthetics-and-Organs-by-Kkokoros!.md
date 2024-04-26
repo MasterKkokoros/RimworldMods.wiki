@@ -5,7 +5,7 @@
   - [Leg](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Leg)
   - [Jaw](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Jaw)
   - [Eye](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Eye)
-  - [[Ear]]
+  - [Ear](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Ear)
   - [[Nose]]
   - [[Neck]]
   - [[Spine]]
