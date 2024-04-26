@@ -20,4 +20,4 @@
   - [Liver](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Liver)
   - [Stomach](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Stomach)
   - [Lung](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Lung)
-  - [[Brain]]
+  - [Brain](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Brain)
