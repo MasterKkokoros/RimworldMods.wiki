@@ -23,7 +23,7 @@
   - [Lung](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Lung)
   - [Brain](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Brain)
 - Supported Xenos
-  - [Apini Playable Race, Continued!](https://steamcommunity.com/sharedfiles/filedetails/?id=2204437968)
+  - [Apini Playable Race, Continued! (apini stuff)](https://steamcommunity.com/sharedfiles/filedetails/?id=2204437968)
   - [Bun Race (tail)](https://steamcommunity.com/sharedfiles/filedetails/?id=2108324996)
   - [Horan, The tiny tiger race (tail)](https://steamcommunity.com/sharedfiles/filedetails/?id=2767517057)
   - [Kiiro Race (tail)](https://steamcommunity.com/sharedfiles/filedetails/?id=2988200143)
