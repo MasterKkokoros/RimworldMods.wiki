@@ -8,8 +8,7 @@ width="150"
 height="150"> <br>
 
 ## wooden jaw
-### Stats
-Part Efficiency: 60%<br>
+- Part Efficiency: 60%<br>
 
 # Tier 1
 <img src="https://github.com/MasterKkokoros/RimworldMods/blob/main/Prosthetics%20and%20Organs%20by%20Kkokoros!/Textures/Things/Item/BodyPart/KokuSimpleProsthesis.png" 
@@ -18,8 +17,7 @@ width="150"
 height="150"> <br>
 
 ## hydraulic jaw
-### Stats
-Part Efficiency: 75%<br>
+- Part Efficiency: 75%<br>
 
 # Tier 2
 <img src="https://github.com/MasterKkokoros/RimworldMods/blob/main/Prosthetics%20and%20Organs%20by%20Kkokoros!/Textures/Things/Item/BodyPart/KokuBionics.png" 
@@ -28,14 +26,12 @@ width="150"
 height="150"> <br>
 
 ## bionic jaw
-### Stats
-Part Efficiency: 125%<br>
+- Part Efficiency: 125%<br>
 
 ## mute jaw
-### Stats 
-Part Efficiency: 125%<br>
-Talking -200% <br>
-Mood -10<br>
+- Part Efficiency: 125%<br>
+- Talking -200% <br>
+- Mood -10<br>
 
 
 # Tier 3
@@ -45,8 +41,7 @@ width="150"
 height="150"> <br>
 
 ## advanced bionic jaw
-### Stats
-Part Efficiency: 145%<br>
+- Part Efficiency: 145%<br>
 
 # Tier 4
 <img src="https://github.com/MasterKkokoros/RimworldMods/blob/main/Prosthetics%20and%20Organs%20by%20Kkokoros!/Textures/Things/Item/BodyPart/KokuUltraBionics.png" 
@@ -55,6 +50,5 @@ width="150"
 height="150"> <br>
 
 ## ultra bionic jaw
-### Stats
-Part Efficiency: 155%<br>
+- Part Efficiency: 155%<br>
 
