@@ -1,4 +1,4 @@
-# Jaw
+# Ear
 There are 5 tiers of Ears! <br>
 They are replacements for the ears and they replace the pawn's ear. <br>
 ## Tier 0
