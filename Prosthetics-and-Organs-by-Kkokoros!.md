@@ -12,7 +12,7 @@
   - [Pelvis](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Pelvis)
   - [Sternum](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Sternum)
   - [Ribcage](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Ribcage)
-  - [[Exoskeleton]]
+  - [Exoskeleton](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Exoskeleton)
   - [[Misc]]
 - Organs
   - [[Heart]]
