@@ -19,5 +19,5 @@
   - [Kidney](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Kidney)
   - [Liver](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Liver)
   - [Stomach](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Stomach)
-  - [[Lung]]
+  - [Lung](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Lung)
   - [[Brain]]
