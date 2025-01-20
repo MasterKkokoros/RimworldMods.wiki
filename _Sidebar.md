@@ -40,3 +40,7 @@
       - [NewRatkinPlus (tail,ear)](https://steamcommunity.com/sharedfiles/filedetails/?id=1578693166)
       - [Moyo-From the depth (tail)](https://steamcommunity.com/sharedfiles/filedetails/?id=2182305386)
   - [[Plants](https://github.com/MasterKkokoros/RimworldMods/wiki/Plants)]
+      - [Steel Plant](https://github.com/MasterKkokoros/RimworldMods/wiki/Plants-Steel)
+      - [Component Plant](https://github.com/MasterKkokoros/RimworldMods/wiki/Plants-Component)
+      - [Advanced Component Plant](https://github.com/MasterKkokoros/RimworldMods/wiki/Plants-AdvComponent)
+      - [Meat Plant](https://github.com/MasterKkokoros/RimworldMods/wiki/Plants-Meat)
