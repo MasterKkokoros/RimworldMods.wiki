@@ -1,0 +1,5 @@
+- Plants
+  - [Steel Plant](https://github.com/MasterKkokoros/RimworldMods/wiki/Plants-Steel)
+  - [Component Plant](https://github.com/MasterKkokoros/RimworldMods/wiki/Plants-Component)
+  - [Advanced Component Plant](https://github.com/MasterKkokoros/RimworldMods/wiki/Plants-AdvComponent)
+  - [Meat Plant](https://github.com/MasterKkokoros/RimworldMods/wiki/Plants-Meat)
