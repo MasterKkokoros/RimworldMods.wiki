@@ -1,5 +1,5 @@
-Steel plant <br>
-A steel plant <br>
+Component plant <br>
+A component plant <br>
 <img src="https://github.com/MasterKkokoros/RimworldMods/blob/main/Component%20plant/Textures/Things/Plant/ComponentIndustrial.png" 
 alt="Tier 0 image" 
 width="150" 
