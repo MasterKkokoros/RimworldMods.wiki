@@ -2,4 +2,41 @@
 
 - [[Wiki](https://github.com/MasterKkokoros/RimworldMods/wiki)]
   - [[Prosthetics and Organs by Kkokoros!](https://github.com/MasterKkokoros/RimworldMods/wiki/Prosthetics-and-Organs-by-Kkokoros!)]
+    - Prosthetics
+      - [Shoulder-arm](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Shoulder%E2%80%90arm)
+      - [Leg](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Leg)
+      - [Jaw](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Jaw)
+      - [Eye](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Eye)
+      - [Ear](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Ear)
+      - [Nose](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Nose)
+      - [Neck](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Neck)
+      - [Spine](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Spine)
+      - [Pelvis](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Pelvis)
+      - [Sternum](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Sternum)
+      - [Ribcage](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Ribcage)
+      - [Exoskeleton](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Exoskeleton)
+      - Misc
+        - [Dubs Hygiene](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Dubs-Hygiene)
+            - Xenos
+        - Organs Expanded by Kkokoros!
+    - Organs
+      - [Heart](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Heart)
+      - [Kidney](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Kidney)
+      - [Liver](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Liver)
+      - [Stomach](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Stomach)
+      - [Lung](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Lung)
+      - [Brain](https://github.com/MasterKkokoros/RimworldMods/wiki/PAO-Brain)
+    - Supported Xenos
+      - [Apini Playable Race, Continued! (apini stuff)](https://steamcommunity.com/sharedfiles/filedetails/?id=2204437968)
+      - [Bun Race (tail)](https://steamcommunity.com/sharedfiles/filedetails/?id=2108324996)
+      - [Horan, The tiny tiger race (tail)](https://steamcommunity.com/sharedfiles/filedetails/?id=2767517057)
+      - [Kiiro Race (tail)](https://steamcommunity.com/sharedfiles/filedetails/?id=2988200143)
+      - [Maru Race (tail)](https://steamcommunity.com/sharedfiles/filedetails/?id=2817638066)
+      - [Nyaron race (tail)](https://steamcommunity.com/sharedfiles/filedetails/?id=1854376306)
+      - [Rabbie The Moonrabbit race (tail)](https://steamcommunity.com/sharedfiles/filedetails/?id=1837246563)
+      - [Kurin HAR Edition (tail,ear)](https://steamcommunity.com/sharedfiles/filedetails/?id=2326430787)
+      - [Naki Race HAR Edition (tail,ear)](https://steamcommunity.com/sharedfiles/filedetails/?id=2889039997)
+      - [Silkiera Race (tail,ear)](https://steamcommunity.com/sharedfiles/filedetails/?id=2233666290)
+      - [NewRatkinPlus (tail,ear)](https://steamcommunity.com/sharedfiles/filedetails/?id=1578693166)
+      - [Moyo-From the depth (tail)](https://steamcommunity.com/sharedfiles/filedetails/?id=2182305386)
   - [[Plants](https://github.com/MasterKkokoros/RimworldMods/wiki/Plants)]
