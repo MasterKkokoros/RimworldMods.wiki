@@ -3,7 +3,7 @@ A steel plant <br>
 <img src="https://github.com/MasterKkokoros/RimworldMods/blob/main/Steel%20plant/Textures/Things/Plant/Steel.png" 
 alt="Tier 0 image" 
 width="150" 
-height="150"> <br>
+height="150">
 <img src="https://github.com/MasterKkokoros/RimworldMods/blob/main/Steel%20plant/Textures/Things/Plant/Steel_Immature.png" 
 alt="Tier 0 image" 
 width="150" 
