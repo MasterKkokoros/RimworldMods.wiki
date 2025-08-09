@@ -10,7 +10,7 @@ width="150"
 height="150"> <br>
 
 ## Stats
-- Skills: 15 farming<br>
-- Growth: 25 days <br>
+- Skills: 10 farming<br>
+- Growth: 30 days <br>
 - Yeld: 1 <br>
 - Sowable: yes <br>
